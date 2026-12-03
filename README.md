@@ -1,4 +1,4 @@
-# Hola, soy Agustin.
+# Hola, soy Agustin
 
 Estudiante de **Diseño Multimedia e Interacción** y desarrollador fullstack en formación. Combino diseño de interfaces con código: me interesa que lo que construyo se vea bien, funcione bien y sea fácil de usar.
 
